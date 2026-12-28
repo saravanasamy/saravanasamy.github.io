@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Saravanakumar Muthusamy</title>
-<meta name="claude:search" content="Personal portfolio website of Saravanakumar Muthusamy, a lead full-stack developer. Visitors read about projects, skills with years of use, work history and contact links. The first screen is an illustrated sunrise over hills with palms and a small house with a lit window. Also called a developer portfolio or resume site.">
+<meta name="claude:search" content="Personal portfolio website of Saravanakumar Muthusamy, a lead full-stack developer. Visitors read about projects, skills with years of use, work history and contact links. The first screen is an illustrated sunrise over hills with palms and a small house with a lit window. A switch opens the modern version. Also called a developer portfolio or resume site.">
 <meta name="description" content="Lead full-stack developer with 10+ years in PHP, Laravel, Symfony, Pimcore, Node.js, React, Vue and Angular. Projects, skills and contact.">
 <meta property="og:title" content="Saravanakumar Muthusamy, Lead Developer">
 <meta property="og:description" content="PHP, Laravel, Symfony, Pimcore, Node.js, React, Vue and Angular. 10+ years of web applications.">
@@ -30,8 +30,9 @@ a{color:inherit;text-underline-offset:4px}a:focus-visible{outline:3px solid var(
 .hero{background:linear-gradient(var(--sky1),var(--sky2));overflow:hidden}
 nav{display:flex;flex-wrap:wrap;gap:4px 28px;padding:14px max(5vw,16px,50% - 600px);font-weight:600}
 nav a{text-decoration:none;padding:10px 0;min-height:44px}nav a:hover{text-decoration:underline}
-nav a:first-child{margin-right:auto;font-weight:750}
-@media(max-width:520px){nav{gap:0 22px}nav a:first-child{display:none}}
+nav>a:first-child{margin-right:auto;font-weight:750}
+@media(max-width:520px){nav{gap:0 22px}nav>a:first-child{display:none}}
+.swap{display:flex;border:2px solid var(--ink)}nav .swap a,.swap b{display:grid;place-items:center;min-height:40px;padding:0 14px;margin:0;font-weight:650}.swap b{background:var(--ink);color:var(--bg)}@media(max-width:520px){nav .swap a:first-child{display:grid}nav .swap{order:-1;margin-right:auto}nav{gap:4px 18px}}
 .say{padding:clamp(20px,4vw,56px) max(5vw,16px) 0}
 .say h1{font-size:clamp(40px,7vw,52px)}
 .say p{max-width:34em;margin-top:16px;font-size:clamp(18px,2vw,21px);line-height:1.45}
@@ -44,7 +45,7 @@ nav a:first-child{margin-right:auto;font-weight:750}
 .hero svg{display:block;width:100%;height:clamp(230px,34vw,460px);margin-top:-12px}
 </style>
 <header class="hero">
-<nav aria-label="Main"><a href="#top">Saravanakumar M</a><a href="#work">Work</a><a href="#skills">Skills</a><a href="#experience">Experience</a><a href="#contact">Contact</a></nav>
+<nav aria-label="Main"><a href="#top">Saravanakumar M</a><a href="#work">Work</a><a href="#skills">Skills</a><a href="#experience">Experience</a><a href="#contact">Contact</a><span class="swap" role="group" aria-label="Site version"><b aria-current="page">Classic</b><a href="./modern.html">Modern</a></span></nav>
 <div class="say" id="top"><div class="in"><div>
 <h1>Saravanakumar Muthusamy</h1>
 <p>Lead developer from Coimbatore, India. I build web applications end to end: PHP, Laravel, Symfony, Pimcore and Node.js behind them, React, Vue and Angular in front.</p>
@@ -92,7 +93,7 @@ nav a:first-child{margin-right:auto;font-weight:750}
 <section class="band" id="work"><div class="in">
 <h2>Selected work</h2>
 <ul class="jobs" id="jobs"></ul>
-<p class="more">I have also built a tax filing system that connects clients with auditors, a call centre lead management system with a configurable workflow engine, and an employee and customer portal for a car brand.</p>
+<p class="more">I have also built a tax filing system that connects clients with auditors, a call centre lead management system with a configurable workflow engine, and an employee and customer portal for <a href="https://audineev.com/" target="_blank" rel="noopener">Audineev</a>.</p>
 </div></section>
 
 <style>
@@ -156,15 +157,15 @@ footer{margin-top:40px;padding-top:18px;border-top:1px solid #ffffff40;color:#c6
 {
 const jobs=[
 ["EnhanceMD","Healthcare, USA",["Four-step online intake: questions, eligibility, prescription and virtual consultation","Payments with monthly and quarterly subscriptions","Plan builder, cart and wishlist"],"Laravel, React, Next.js, TypeScript, MySQL","https://www.enhance.md/","enhance.md"],
-["Swiss luxury brand store","Luxury e-commerce, Switzerland",["Product pages built on Pimcore objects, documents and assets","Checkout in several languages and currencies","Separate roles for store managers and admins"],"Pimcore, Symfony, React, Next.js, Azure DevOps"],
-["Airline retail platform","Aviation retail, Japan",["Catalogue and product management for airline shops","Role-based access for store managers, airline managers and admins","Refactored older modules to make the portal faster and easier to maintain"],"Pimcore, Symfony, React, MySQL"],
+["Rolex","Luxury e-commerce, Switzerland",["Product pages built on Pimcore objects, documents and assets","Checkout in several languages and currencies","Separate roles for store managers and admins"],"Pimcore, Symfony, React, Next.js, Azure DevOps","https://www.huber.li/li/de/","huber.li"],
+["Panasonic Aviation","Airline retail, Japan",["Catalogue and product management for airline shops","Role-based access for store managers, airline managers and admins","Refactored older modules to make the portal faster and easier to maintain"],"Pimcore, Symfony, React, MySQL"],
 ["SoupedUp","Food safety for aged care",["Food safety and compliance tracking across facilities","Staff scheduling and task workflows","Training module with certification tracking"],"Laravel, React, AWS RDS, GitHub Actions","https://app.soupedup.com/users/login","app.soupedup.com"],
 ["SAM CRM","Customer relationship management",["Mobile app published on Google Play and the App Store","Email campaigns, events and chatbot management","Mentored a team of four developers"],"Laravel, Vue.js, MySQL, Cordova","https://love.sam.ai","love.sam.ai"],
 ["PolicySavings","Insurance lead generation",["Seven branded websites from one codebase","Live phone number checks with Twilio","Leads validated, stored and shared through partner APIs in real time"],"Laravel, Node.js, Angular, MongoDB","https://www.policysavings.com/","policysavings.com"]];
 document.getElementById('jobs').innerHTML=jobs.map(([n,k,d,w,u,t])=>`<li><h3>${n}</h3><p class="kind">${k}</p><ul class="did">${d.map(x=>`<li>${x}</li>`).join('')}</ul><p class="with">${w}</p>${u?`<a href="${u}" target="_blank" rel="noopener">Visit ${t}</a>`:''}</li>`).join('');
 const years=[["PHP",10],["Laravel",10],["MongoDB",8],["TypeScript",7],["Symfony",5],["Pimcore",5],["React",5],["Vue.js",5],["Node.js",5],["Angular",2]];
 document.getElementById('bars').innerHTML=years.map(([n,y])=>`<li><span>${n}</span><i style="width:${y*10}%"></i><b>${y}</b></li>`).join('');
-const time=[["May 2022 to now","Lead Developer","Nuvio Ventures India","EnhanceMD, a Swiss luxury brand store and an airline retail platform"],["May 2021 to May 2022","Lead Developer","Ignitho Technologies","SoupedUp platform, working fully remotely"],["Oct 2018 to May 2021","Senior PHP Developer","USA Web Solutions","SAM CRM and a tax filing system"],["May 2016 to Sep 2018","PHP Developer","Rsales Arm IT Services","Car brand portal, call centre CRM and PolicySavings"],["May 2011 to Apr 2016","Assistant Professor and Software Developer","Chettinad College of Engineering and Technology","Taught computer science and built applications at the college software centre"]];
+const time=[["May 2022 to now","Lead Developer","Nuvio Ventures India","EnhanceMD, Rolex and Panasonic Aviation"],["May 2021 to May 2022","Lead Developer","Ignitho Technologies","SoupedUp platform, working fully remotely"],["Oct 2018 to May 2021","Senior PHP Developer","USA Web Solutions","SAM CRM and a tax filing system"],["May 2016 to Sep 2018","PHP Developer","Rsales Arm IT Services","Audineev portal, call centre CRM and PolicySavings"],["May 2011 to Apr 2016","Assistant Professor and Software Developer","Chettinad College of Engineering and Technology","Taught computer science and built applications at the college software centre"]];
 document.getElementById('time').innerHTML=time.map(([w,r,c,p])=>`<li><span class="when">${w}</span><div><h3>${r}, ${c}</h3><p>${p}</p></div></li>`).join('');
 }
 </script>
