@@ -35,6 +35,9 @@ nav a:first-child{margin-right:auto;font-weight:750}
 .say{padding:clamp(20px,4vw,56px) max(5vw,16px) 0}
 .say h1{font-size:clamp(40px,7vw,52px)}
 .say p{max-width:34em;margin-top:16px;font-size:clamp(18px,2vw,21px);line-height:1.45}
+.say .in{display:flex;align-items:center;justify-content:space-between;gap:20px 40px}
+.say img{flex:none;width:clamp(180px,18vw,240px);height:auto;aspect-ratio:1;object-fit:cover;border-radius:50%;border:5px solid var(--ink);background:#fff}
+@media(max-width:700px){.say .in{flex-direction:column-reverse;align-items:flex-start}.say img{width:140px}}
 .go{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
 .go a{display:inline-flex;align-items:center;min-height:48px;padding:4px 22px;border:2px solid var(--ink);font-weight:650;text-decoration:none}
 .go a:first-child{background:var(--ink);color:var(--bg)}.go a:hover{text-decoration:underline}
@@ -42,10 +45,11 @@ nav a:first-child{margin-right:auto;font-weight:750}
 </style>
 <header class="hero">
 <nav aria-label="Main"><a href="#top">Saravanakumar M</a><a href="#work">Work</a><a href="#skills">Skills</a><a href="#experience">Experience</a><a href="#contact">Contact</a></nav>
-<div class="say" id="top"><div class="in">
+<div class="say" id="top"><div class="in"><div>
 <h1>Saravanakumar Muthusamy</h1>
 <p>Lead developer from Coimbatore, India. I build web applications end to end: PHP, Laravel, Symfony, Pimcore and Node.js behind them, React, Vue and Angular in front.</p>
-<div class="go"><a href="mailto:saravanakumar170588@gmail.com">Email me</a><a href="https://github.com/saravanasamy" target="_blank" rel="noopener">GitHub</a><a href="https://www.linkedin.com/in/saravanakumar-muthusamy-7165ab316/" target="_blank" rel="noopener">LinkedIn</a></div>
+<div class="go"><a href="mailto:saravanakumar170588@gmail.com">Email me</a><a href="https://github.com/saravanasamy" target="_blank" rel="noopener">GitHub</a><a href="https://www.linkedin.com/in/saravanakumar-muthusamy-7165ab316/" target="_blank" rel="noopener">LinkedIn</a></div></div>
+<img src="https://avatars.githubusercontent.com/u/137388038?s=460&amp;v=4" width="460" height="460" alt="Portrait of Saravanakumar Muthusamy" onerror="this.remove()">
 </div></div>
 <svg viewBox="0 0 1440 460" preserveAspectRatio="xMaxYMax slice" role="img" aria-label="Sunrise over hills, with palm trees and a small house with a lit window">
 <circle cx="1010" cy="190" r="112" fill="var(--sun)"/>
