@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Saravanakumar Muthusamy</title>
+<meta name="claude:search" content="Portfolio website of Saravanakumar Muthusamy, a lead full-stack developer. The first screen is an illustrated street at sunrise where each of nine buildings is a project; visitors press a building to read about it. Below are ways of working, skills drawn as towers, work history, common questions and contact links. Also called a developer portfolio or resume site.">
+<meta name="description" content="Lead full-stack developer with 10+ years in PHP, Laravel, Symfony, Pimcore, Node.js, React, Vue and Angular. Open to remote work.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Anek+Latin:wdth,wght@75..125,400..800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0c1a22);--ink:light-dark(#10242c,#f3efe4);--soft:light-dark(#4a5e66,#a9bac0);--line:light-dark(#d5dcdd,#28404b);--sky1:light-dark(#ffc23d,#0c1a22);--sky2:light-dark(#ffe9b8,#2b4e61);--sun:light-dark(#f0522b,#f7e3b0);--h1:light-dark(#f5b877,#234555);--h2:light-dark(#d98f6c,#1d3d4b);--road:light-dark(#0f3d44,#07141a);--deep:light-dark(#0f3d44,#081319);--red:light-dark(#c13412,#ff8a63);--glass:light-dark(#cfe9ea,#ffd257);--cream:light-dark(#fff8e8,#8ea3a8);--clay:light-dark(#d9603b,#8d4632);--teal:light-dark(#1f7a80,#1d5a60);--plum:light-dark(#6d4a63,#4c3a50);--gold:light-dark(#f2a51f,#a8761f);--dark:light-dark(#10242c,#06131a);--lamp:#ffd257}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:16px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 "Anek Latin",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,p,ul,ol,dl,dd{margin:0}ul,ol{padding:0;list-style:none}
+h1,h2{font-weight:750;font-stretch:88%;line-height:1.05;text-wrap:balance}
+h2{font-size:clamp(32px,4.2vw,46px)}h3{font-size:23px;line-height:1.2;font-weight:700}
+a{color:inherit;text-underline-offset:4px}:focus-visible{outline:3px solid var(--red);outline-offset:3px}
+button{font:inherit;color:inherit;cursor:pointer}
+.band{padding:clamp(48px,6.5vw,92px) max(5vw,16px)}.in{max-width:1200px;margin:auto}
+.lead{max-width:38em;margin-top:12px;color:var(--soft);font-size:19px}
+.hero{background:linear-gradient(var(--sky1),var(--sky2));overflow:hidden}
+nav{display:flex;flex-wrap:wrap;align-items:center;gap:0 28px;padding:12px max(5vw,16px,50% - 600px);font-weight:600}
+nav a{text-decoration:none;padding:9px 0;min-height:44px}nav a:hover{text-decoration:underline}
+.swap{display:flex;border:2px solid var(--ink);margin-left:auto}nav .swap a,.swap b{display:grid;place-items:center;min-height:40px;padding:0 14px;font-weight:650}.swap b{background:var(--ink);color:var(--bg)}@media(max-width:820px){nav .swap{order:-1;margin:0}nav::before{content:"";flex-basis:100%;order:-1}nav .swap{order:-2;flex:none}}
+.say{padding:clamp(18px,3vw,40px) max(5vw,16px) 0}
+.say h1{font-size:clamp(36px,5vw,52px);max-width:19em}
+.who{display:flex;flex-wrap:wrap;align-items:center;gap:16px 20px;margin-top:20px}
+.who img{width:76px;height:76px;border-radius:50%;border:4px solid var(--ink);background:#fff}
+.who p{flex:1 1 20em;max-width:35em;font-size:19px;line-height:1.4}
+.go{display:flex;flex-wrap:wrap;gap:10px}
+.go a{display:inline-flex;align-items:center;min-height:48px;padding:4px 20px;border:2px solid var(--ink);font-weight:650;text-decoration:none}
+.go a:first-child{background:var(--ink);color:var(--bg)}.go a:hover{text-decoration:underline}
+.walk{overflow-x:auto;scrollbar-width:thin;margin-top:-6px}
+.walk svg{display:block;width:100%;min-width:1180px;height:auto}
+.b{cursor:pointer;outline:none}.b .up{transition:transform .25s}.b:hover .up,.b[aria-pressed=true] .up{transform:translateY(-9px)}
+.b text{font-size:17px;font-weight:650;fill:#f6f1e4;text-anchor:middle}.b .tag{fill:transparent}
+.b[aria-pressed=true] .tag{fill:var(--lamp)}.b[aria-pressed=true] text{fill:#10242c}.b:focus-visible .tag{stroke:#fff;stroke-width:3}
+#me{transition:transform .7s ease-in-out}#sun{cursor:pointer}
+.room{background:var(--road);color:#f6f1e4;padding:26px max(5vw,16px) clamp(40px,5vw,64px);margin-top:-1px}
+.room .in{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:24px clamp(28px,5vw,72px)}
+.room h2{color:var(--lamp)}.room .for{font-weight:650;margin-top:6px}.room .tell{margin-top:14px;font-size:19px;line-height:1.5}
+.room .with{margin-top:16px;color:#b9cccc}.room a{display:inline-block;padding:10px 0;font-weight:650;color:var(--lamp)}
+.room li{padding:11px 0;border-top:1px solid #ffffff38}.room li b{display:block}
+.step{display:flex;gap:10px;margin-top:14px}.step button{min-height:46px;padding:4px 18px;background:none;border:2px solid #f6f1e4;font-weight:650}.step button:hover{background:#f6f1e4;color:#10242c}
+.can{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:30px clamp(28px,5vw,72px);margin-top:32px}
+.can li{border-top:3px solid var(--ink);padding-top:16px}.can p{margin-top:6px}
+#how{background:var(--sky1)}
+.path{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px clamp(24px,4vw,52px);margin-top:32px}
+.path li{position:relative;padding-top:26px}.path li::before{content:"";position:absolute;top:6px;left:0;right:calc(-1*clamp(24px,4vw,52px));border-top:3px dashed var(--ink)}
+.path li::after{content:"";position:absolute;top:-1px;left:0;width:17px;height:17px;border-radius:50%;background:var(--red)}
+.path li:nth-child(3n)::before{right:0}
+.sky{display:grid;grid-template-columns:repeat(10,minmax(0,1fr));gap:clamp(5px,1.4vw,18px);align-items:end;margin-top:28px;border-bottom:12px solid var(--road)}
+.sky li{text-align:center;font-weight:650;line-height:1.2}.sky b{display:block;font-size:26px}
+.sky i{display:grid;gap:7px;padding:10px 16%;margin-top:8px;background:var(--c)}.sky i u{height:13px;background:var(--glass)}
+.names{display:grid;grid-template-columns:repeat(10,minmax(0,1fr));gap:clamp(5px,1.4vw,18px);text-align:center;font-weight:650;padding-top:8px}
+.sets{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px clamp(24px,4vw,52px);margin-top:36px}.sets dt{font-weight:700;font-size:19px}.sets dd{color:var(--soft)}
+.time{margin-top:28px}.time li{display:grid;grid-template-columns:12em minmax(0,1fr);gap:4px 32px;padding:20px 0;border-top:1px solid var(--line)}
+.time .when{font-weight:650;color:var(--red)}.time p{color:var(--soft);max-width:44em}
+details{border-top:1px solid var(--line)}details:last-child{border-bottom:1px solid var(--line)}
+summary{padding:16px 0;font-weight:700;font-size:20px;cursor:pointer}details p{padding:0 0 20px;max-width:44em}
+#contact{background:var(--deep);color:#f6f1e4}#contact p{margin-top:12px;max-width:36em;font-size:19px}
+#contact .big{display:inline-block;margin:18px 0 20px;font-size:clamp(20px,4.6vw,40px);font-weight:700;font-stretch:85%;color:var(--lamp);overflow-wrap:anywhere}
+#contact .ln a{display:inline-block;padding:10px 28px 10px 0;font-weight:600}
+@media(max-width:820px){.room .in,.path,.sets,.can{grid-template-columns:minmax(0,1fr)}.path li::before{right:0}
+.sky,.names{display:none}.few{display:grid!important}.time li{grid-template-columns:minmax(0,1fr)}nav{gap:0 20px}}
+.few{display:none;gap:10px;margin-top:24px}.few li{display:grid;grid-template-columns:6em minmax(0,1fr) 1.6em;align-items:center;gap:10px;font-weight:650}.few i{display:flex;gap:4px;padding:5px;background:var(--c);justify-self:start}.few u{width:9px;height:13px;background:var(--glass)}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}}
+</style>
+</head>
+<body>
+<header class="hero">
+<nav aria-label="Main"><a href="#street">Projects</a><a href="#can">What I do</a><a href="#skills">Skills</a><a href="#past">Experience</a><a href="#contact">Contact</a><span class="swap" role="group" aria-label="Site version"><a href="./index.html">Classic</a><a href="./modern.html">Modern</a><b aria-current="page">Street</b></span></nav>
+<div class="say"><div class="in">
+<h1>Every building on this street is a web application I helped build.</h1>
+<div class="who"><img src="https://avatars.githubusercontent.com/u/137388038?s=200&amp;v=4" width="76" height="76" alt="Portrait of Saravanakumar" onerror="this.remove()">
+<p>I'm Saravanakumar Muthusamy, a lead developer in Coimbatore, India. Choose a building to step inside.</p>
+<div class="go"><a href="mailto:saravanakumar170588@gmail.com">Email me</a><a href="https://www.linkedin.com/in/saravanakumar-muthusamy-7165ab316/" target="_blank" rel="noopener">LinkedIn</a><a href="https://github.com/saravanasamy" target="_blank" rel="noopener">GitHub</a></div></div>
+</div></div>
+<div class="walk" id="street"><svg id="town" viewBox="0 0 1440 440" role="group" aria-label="A street of nine buildings, one for each project"></svg></div>
+</header>
+<section class="room" aria-live="polite"><div class="in" id="room"></div></section>
+
+<section class="band" id="can"><div class="in">
+<h2>What I can take off your hands</h2>
+<ul class="can">
+<li><h3>Build a product from the first meeting to release</h3><p>I turn requirements into user stories and estimates, design the system and database, build both sides and ship it. EnhanceMD's intake, cart, payments and subscriptions are one example.</p></li>
+<li><h3>Make Pimcore and Symfony work for a business</h3><p>Product data, documents, assets, several languages and several currencies. I hold all the Pimcore Academy certifications, from Developer to Consultant.</p></li>
+<li><h3>Make an older system fast again</h3><p>On the Panasonic Aviation portal I reworked older modules so they run faster and are easier to maintain.</p></li>
+<li><h3>Lead a small team</h3><p>I plan sprints, review code, set standards and mentor. On SAM CRM I mentored four developers while still writing code myself.</p></li>
+</ul></div></section>
+
+<section class="band" id="how"><div class="in">
+<h2>How a project goes with me</h2>
+<ol class="path">
+<li><h3>Listen</h3><p>I talk to the client or product owner until the goal is clear, then write it as stories with estimates.</p></li>
+<li><h3>Design</h3><p>Modules, data flow, API contracts and database tables go on paper before any code.</p></li>
+<li><h3>Plan</h3><p>Work is split into sprints, with a release plan and a way to roll back.</p></li>
+<li><h3>Build</h3><p>Back end and front end together, with code review and the same standards for everyone.</p></li>
+<li><h3>Test</h3><p>PHPUnit for the code, Postman for the APIs, and support while users try it.</p></li>
+<li><h3>Release and look after</h3><p>Automated deployment on AWS or Azure DevOps, then monitoring and production fixes.</p></li>
+</ol></div></section>
+
+<section class="band" id="skills"><div class="in">
+<h2>One floor for every year of use</h2>
+<ul class="sky" id="sky"></ul><div class="names" id="names" aria-hidden="true"></div><ul class="few" id="few"></ul>
+<dl class="sets">
+<div><dt>Databases and search</dt><dd>MySQL, PostgreSQL, SQL Server, MongoDB, DynamoDB, Redis, Elasticsearch</dd></div>
+<div><dt>APIs and security</dt><dd>REST, GraphQL, webhooks, OAuth 2.0, JWT, role-based access</dd></div>
+<div><dt>Payments and messaging</dt><dd>Stripe, PayPal, Twilio, SendGrid, Firebase push notifications</dd></div>
+<div><dt>Cloud and delivery</dt><dd>AWS (RDS, Lambda, S3, SQS, CloudWatch), Docker, Azure DevOps, Jenkins, GitHub Actions</dd></div>
+<div><dt>Testing</dt><dd>PHPUnit, Jest, Cypress, Playwright, Postman</dd></div>
+<div><dt>AI tools I work with</dt><dd>Claude, GitHub Copilot, Cursor, MCP</dd></div>
+</dl></div></section>
+
+<section class="band" id="past" style="padding-top:0"><div class="in">
+<h2>From the classroom to leading teams</h2>
+<ul class="time" id="time"></ul></div></section>
+
+<section class="band" style="padding-top:0"><div class="in">
+<h2 style="margin-bottom:24px">Good to know before you write</h2>
+<details open><summary>Do you work remotely?</summary><p>Yes, from India. I worked fully remotely at Ignitho, and I can overlap with UK and US hours in my evening.</p></details>
+<details><summary>Full-time or contract?</summary><p>Both are fine, and so is part-time.</p></details>
+<details><summary>Are you a back-end or a front-end developer?</summary><p>Both. My longest experience is PHP and Laravel, at 10 years or more. I have used React, Vue and Node.js for about five years each.</p></details>
+<details><summary>Which countries have you delivered for?</summary><p>The USA, the UK, Australia, Switzerland and Japan.</p></details>
+<details><summary>What did you study?</summary><p>M.E. in Computer Science at Anna University, Chennai (2009 to 2011, CGPA 8.27), after a B.Tech in Information Technology at Kalasalingam University (2005 to 2009).</p></details>
+</div></section>
+
+<section class="band" id="contact"><div class="in">
+<h2>There is room for one more building</h2>
+<p>Tell me what you want to build, or which team needs a hand.</p>
+<a class="big" href="mailto:saravanakumar170588@gmail.com">saravanakumar170588@gmail.com</a>
+<div class="ln"><a href="https://www.linkedin.com/in/saravanakumar-muthusamy-7165ab316/" target="_blank" rel="noopener">LinkedIn</a><a href="https://github.com/saravanasamy" target="_blank" rel="noopener">GitHub</a><a href="#street">Back to the street</a></div>
+</div></section>
+
+<script>
+{
+const $=i=>document.getElementById(i);
+const R=(x,y,w,h,f,o='')=>`<rect x="${x}" y="${y}" width="${w}" height="${h}" fill="var(--${f})" ${o}/>`,P=(d,f,o='')=>`<path d="${d}" fill="${f?`var(--${f})`:'none'}" ${o}/>`,C=(x,y,r,f,o='')=>`<circle cx="${x}" cy="${y}" r="${r}" fill="var(--${f})" ${o}/>`;
+const grid=(x,y,c,r,w,h,gx,gy)=>Array.from({length:c*r},(_,i)=>R(x+i%c*gx,y+(i/c|0)*gy,w,h,'glass')).join('');
+const shade=(w,h)=>`<rect x="${w*.8}" y="${-h}" width="${w*.2}" height="${h}" fill="#0002"/>`;
+const L='stroke="var(--dark)" stroke-width="4" stroke-linecap="round"';
+const art=[
+[130,R(0,-128,130,128,'cream')+shade(130,128)+R(-5,-138,140,12,'teal')+C(65,-164,25,'teal')+P('M59-180h12v10h10v12h-10v10h-12v-10h-10v-12h10z','cream')+grid(12,-112,4,1,20,28,29,0)+R(12,-64,30,38,'glass')+R(88,-64,30,38,'glass')+R(50,-68,30,68,'teal')+R(46,-76,38,8,'clay')],
+[120,R(10,-196,100,196,'plum')+`<rect x="90" y="-196" width="20" height="196" fill="#0002"/>`+P('M2-194L60-262 118-194z','clay')+C(60,-160,29,'cream')+C(60,-160,29,'cream','stroke="var(--gold)" stroke-width="5"')+P('M60-178v18l13 8','',L)+R(4,-122,112,9,'gold')+P('M22-20v-58a16 16 0 0 1 32 0v58zM66-20v-58a16 16 0 0 1 32 0v58z','glass')+R(10,-16,100,16,'dark')],
+[150,R(104,-190,20,190,'cream')+P('M88-222h52l-9 34h-34z','glass')+R(84,-232,60,10,'clay')+P('M114-232v-26','',L)+P('M0 0v-74q48-62 100 0V0z','teal')+P('M12 0v-66q38-44 76 0V0z','dark')+P('M26-8q0-34 24-36 24 2 24 36z','cream')+P('M44-44l6-30 6 30z','clay')+grid(37,-32,3,1,7,8,10,0)+R(8,-16,84,5,'cream')],
+[140,R(96,-164,18,60,'plum')+P('M105-172q-14-14 0-26t0-26','','stroke="var(--cream)" stroke-width="6" stroke-linecap="round"')+R(0,-100,140,100,'gold')+shade(140,100)+P('M-8-98L70-152 148-98z','clay')+C(70,-118,11,'glass')+[0,1,2,3,4,5,6].map(i=>R(i*20,-80,20,18,i%2?'cream':'clay')).join('')+R(12,-54,56,34,'glass')+R(86,-54,34,54,'plum')],
+[110,R(5,-200,100,200,'teal')+`<rect x="85" y="-200" width="20" height="200" fill="#0002"/>`+P('M18-262h74v44h-44l-14 15v-15h-16z','cream')+C(40,-240,5,'clay')+C(56,-240,5,'clay')+C(72,-240,5,'clay')+grid(17,-184,3,5,20,22,28,31)+R(40,-24,30,24,'dark')],
+[140,R(0,-20,140,20,'cream')+R(8,-104,124,86,'plum')+[14,46,78,110].map(x=>R(x,-100,16,80,'cream')).join('')+R(2,-114,136,14,'cream')+P('M-4-112L70-162 144-112z','clay')+C(70,-130,10,'lamp')+R(62,-62,16,42,'glass')],
+[115,R(5,-166,105,166,'clay')+`<rect x="89" y="-166" width="21" height="166" fill="#0002"/>`+R(0,-176,115,12,'dark')+R(24,-198,30,23,'plum')+grid(17,-150,4,3,15,24,22,36)+R(16,-38,34,38,'glass')+R(62,-38,34,38,'glass')],
+[130,P('M65-140v-92M45-140l20-60 20 60','',L)+P('M47-240a24 24 0 0 0 0 28M83-240a24 24 0 0 1 0 28M36-250a40 40 0 0 0 0 48M94-250a40 40 0 0 1 0 48','','stroke="var(--clay)" stroke-width="5" stroke-linecap="round"')+R(0,-142,130,142,'cream')+shade(130,142)+R(0,-142,130,10,'gold')+R(10,-120,110,26,'glass')+R(10,-82,110,26,'glass')+R(50,-42,30,42,'clay')],
+[165,R(4,-112,157,112,'cream')+P('M-6-108q10-68 88-72 80 4 89 72-14-14-29 0-15-14-30 0-15-14-30 0-15-14-30 0-15-14-29 0-14-14-29 0z','teal')+P('M82-180v-14','',L)+['clay','teal','gold','plum','clay','teal','gold'].map((c,i)=>R(9+i*21.4,-58,17,58,c)+R(12+i*21.4,-51,11,13,'glass')).join('')+R(9,-86,146,14,'glass')]];
+const jobs=[
+["EnhanceMD","Weight-loss healthcare platform, USA","A patient answers a questionnaire, checks which medicine they qualify for, and meets a health professional online. Then the plan has to arrive every month.",[["Four-step intake","Questions, eligibility, prescription and virtual consultation"],["Plan builder","A program shaped by the patient's own answers"],["Subscriptions","Monthly and quarterly plans, with secure payments"]],"Laravel, React, Next.js, TypeScript, MySQL","https://www.enhance.md/"],
+["Rolex","Multilingual luxury e-commerce, Switzerland","Luxury buyers expect pages as careful as the product. Shoppers see their own language and currency, and store staff keep the content fresh.",[["Product pages","Built on Pimcore objects, documents and assets"],["Local checkout","Several languages and currencies"],["Two kinds of staff","Separate permissions for store managers and admins"]],"Pimcore, Symfony, React, Next.js, Azure DevOps","https://www.huber.li/li/de/"],
+["Panasonic Aviation","Airline retail and catalogues, Japan","Airline shops have their own puzzle: which products go in which catalogue, for which airline, aircraft and cabin.",[["Catalogue mapping","Products assigned to airline catalogues"],["Aircraft and meals","Cabin classes, aircraft details and meal codes"],["Refactoring","Older modules reworked for speed"]],"Pimcore, Symfony, React, MySQL"],
+["SoupedUp","Food safety for aged care homes","In a care home, a missed food safety check matters. This platform keeps the checks, the kitchen, the staff and their training in one place.",[["Compliance","Food safety standards tracked across facilities"],["Tasks and staff","Scheduling, assignments and workload"],["Training","Lessons with certification tracking"]],"Laravel, React, AWS RDS, GitHub Actions","https://app.soupedup.com/users/login"],
+["SAM CRM","Customer relationship management","A sales team's contacts, campaigns and events, on the desk and in the pocket. I took the mobile app all the way to both app stores.",[["Mobile app","Published on Google Play and the App Store"],["Campaigns and events","Email marketing and event management"],["Chatbots","Set up and run automated conversations"]],"Laravel, Vue.js, MySQL, Cordova","https://love.sam.ai"],
+["Tax Pot","Online tax filing","Filing tax means finding the right auditor, sending the right papers and waiting for approval. Tax Pot puts all three in one flow.",[["Auditor matching","Clients request and choose an auditor"],["Document requests","Papers asked for and sent during filing"],["Approvals","The full approval process, step by step"]],"Laravel, Vue.js, MySQL"],
+["Audineev","Employee and customer portal","One portal for the people inside the company and the customers outside it, with a leaderboard to keep things lively.",[["Employees","Data, performance and HR processes"],["Leaderboard","Configurable boards for achievements"],["Documents","Secure storage and sharing"]],"Laravel, Vue.js, MySQL","https://audineev.com/"],
+["Fluent","Lead management for call centres","Call scripts and rules change often. Here an admin changes them on a screen, and no developer has to touch the code.",[["Workflow engine","Branching questions for each campaign"],["Live transfers","Consent captured, then the call handed over in real time"],["Reports","Live campaign numbers for admins and agents"]],"Laravel, Node.js, Angular, MongoDB"],
+["PolicySavings","Insurance lead generation, USA","Seven front doors, one house. Seven branded websites run from a single codebase, each with its own survey.",[["Surveys","Medicare, ACA, auto, life and prescription discounts"],["Phone checks","Numbers verified live with Twilio"],["Lead sharing","Validated and passed to partners in real time"]],"Laravel, Node.js, Angular, MongoDB","https://www.policysavings.com/"]];
+let x=22;const at=[];
+$('town').innerHTML=`<g id="sun" role="button" tabindex="0" aria-label="Switch between day and night"><title>Switch between day and night</title>${C(1012,132,92,'sun')}</g>`
++P('M0 250C160 190 300 170 460 215S760 120 930 170 1240 230 1440 150V400H0z','h1')+P('M0 320C200 250 380 300 600 262S1000 300 1160 262 1360 270 1440 250V400H0z','h2')+R(0,372,1440,68,'road')
++art.map(([w,s],i)=>{const c=x+w/2,t=jobs[i][0],tw=t.length*9.4+22;at.push(c);const g=`<g class="b" role="button" tabindex="0" aria-pressed="false" aria-label="${t}: ${jobs[i][1]}"><rect x="${x-8}" y="120" width="${w+16}" height="310" fill="#0000"/><g class="up"><g transform="translate(${x} 381)">${s}</g></g>${R(x-10,372,w+20,12,'road')}<rect class="tag" x="${c-tw/2}" y="399" width="${tw}" height="30" rx="4"/><text x="${c}" y="420">${t}</text></g>`;x+=w+24;return g}).join('')
++`<g id="me" pointer-events="none"><g transform="translate(0 390)">${C(0,-45,8,'dark')}<path d="M-8-34h16l2 20h-20z" fill="var(--lamp)" stroke="var(--dark)" stroke-width="2"/>${P('M-4-14v14M4-14v14','',L)}</g></g>`;
+const bs=[...document.querySelectorAll('.b')];let now=0;
+const show=(i,move)=>{now=(i+9)%9;const [n,k,s,m,w,u]=jobs[now];bs.forEach((b,j)=>b.setAttribute('aria-pressed',j===now));$('me').style.transform=`translateX(${Math.min(1426,at[now]+art[now][0]/2+8)}px)`;
+$('room').innerHTML=`<div><h2>${n}</h2><p class="for">${k}</p><p class="tell">${s}</p></div><div><ul>${m.map(([a,b])=>`<li><b>${a}</b>${b}</li>`).join('')}</ul><p class="with">Built with ${w}</p>${u?`<a href="${u}" target="_blank" rel="noopener">Visit ${new URL(u).host.replace('www.','')}</a>`:''}<div class="step"><button type="button" id="prev">Previous</button><button type="button" id="next">Next building</button></div></div>`;
+$('prev').onclick=()=>{show(now-1,1);$('prev').focus({preventScroll:true})};$('next').onclick=()=>{show(now+1,1);$('next').focus({preventScroll:true})};
+if(move){const s=$('street');s.scrollTo({left:at[now]/1440*s.scrollWidth-s.clientWidth/2,behavior:'smooth'})}};
+const key=(el,f)=>{el.onclick=f;el.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();f()}}};
+bs.forEach((b,i)=>key(b,()=>show(i,1)));
+key($('sun'),()=>{const r=document.documentElement,d=r.dataset.theme?r.dataset.theme==='dark':matchMedia('(prefers-color-scheme:dark)').matches;r.dataset.theme=d?'light':'dark'});
+show(0);
+const cs=['teal','clay','plum','gold'],years=[["PHP",10],["Laravel",10],["MongoDB",8],["TypeScript",7],["Symfony",5],["Pimcore",5],["React",5],["Vue.js",5],["Node.js",5],["Angular",2]],fl=y=>'<u></u>'.repeat(y);
+$('sky').innerHTML=years.map(([n,y],i)=>`<li aria-label="${n}, ${y} years"><b>${y}</b><i style="--c:var(--${cs[i%4]})">${fl(y)}</i></li>`).join('');
+$('names').innerHTML=years.map(([n])=>`<span>${n}</span>`).join('');
+$('few').innerHTML=years.map(([n,y],i)=>`<li>${n}<i style="--c:var(--${cs[i%4]})">${fl(y)}</i><span>${y}</span></li>`).join('');
+$('time').innerHTML=[["May 2022 to now","Lead Developer, Nuvio Ventures India","Healthcare, luxury retail and aviation: EnhanceMD, Rolex and Panasonic Aviation. I also run code reviews, sprint planning and releases."],["May 2021 to May 2022","Lead Developer, Ignitho Technologies","A fully remote year on SoupedUp."],["Oct 2018 to May 2021","Senior PHP Developer, USA Web Solutions","SAM CRM and Tax Pot, and a mobile app published in both app stores."],["May 2016 to Sep 2018","PHP Developer, Rsales Arm IT Services","Audineev, Fluent and PolicySavings."],["May 2011 to Apr 2016","Assistant Professor and Software Developer, Chettinad College of Engineering and Technology","I taught computer science and built software for the college."]].map(([w,r,p])=>`<li><span class="when">${w}</span><div><h3>${r}</h3><p>${p}</p></div></li>`).join('');
+}
+</script>
+</body>
+</html>
