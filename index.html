@@ -13,7 +13,7 @@
 <style>
 :root{color-scheme:dark;--bg:#120f1a;--ink:#f5f1fa;--soft:#b6adc4;--line:#352f42;--tint:#1d1828;--main:#120f1a;--on:#f5f1fa;--deep:#0b0911;--hot:#ff8fc7;--link:#ff8fc7;--how:#432163;--onhow:#f5f1fa;--a1:#fff;--a2:#e6dcf2;--a3:#cfc1e2;--b1:#ffb3d9;--b2:#ff8fc7;--b3:#dd649f;--c1:#b9a0f5;--c2:#987ddf;--c3:#7c61c4;--d1:#3f3458;--d2:#292139;--d3:#1c1628;--grad:linear-gradient(125deg,#120f1a 30%,#4a2468 75%,#a83a7c)}
 *{box-sizing:border-box;min-width:0}
-html{scroll-behavior:smooth;scroll-padding-top:84px}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Onest,system-ui,sans-serif;overflow-x:clip}
 h1,h2,h3,p,ul,dl,dd{margin:0}ul{padding:0;list-style:none}
 h1,h2,h3{line-height:1.08;font-weight:700;letter-spacing:-.02em;text-wrap:balance}
@@ -23,14 +23,14 @@ a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible{o
 .band{padding:clamp(52px,7vw,100px) max(5vw,16px)}.in{max-width:1200px;margin:auto}
 .lead{color:var(--soft);max-width:46em;margin-top:14px;font-size:18px}
 
-.top{position:sticky;top:0;z-index:5;background:var(--main);color:var(--on);padding:0 max(5vw,16px)}
-.top .in{display:flex;align-items:center;gap:8px 26px;min-height:64px}
-.top nav{display:flex;gap:4px 24px;margin-right:auto}
-.top nav a{flex:none;text-decoration:none;font-weight:550;padding:12px 0}.top nav a:hover{text-decoration:underline}
-.swap{display:flex;flex:none;color:#fff;background:var(--deep);border-radius:99px;padding:4px}
-.swap a,.swap b{display:grid;place-items:center;min-height:40px;padding:0 16px;border-radius:99px;font-size:15px;font-weight:600;text-decoration:none}
-.swap b{background:var(--hot);color:#141414}.swap a:hover{text-decoration:underline}
-@media(max-width:760px){.top nav{overflow-x:auto;scrollbar-width:none;gap:18px}.swap a,.swap b{padding:0 12px;font-size:14px}}
+.top{position:sticky;top:0;z-index:5;background:rgba(18,15,26,.82);-webkit-backdrop-filter:blur(16px);backdrop-filter:blur(16px);border-bottom:1px solid var(--line);color:var(--on);padding:0 max(5vw,16px)}
+.top .in{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:16px;min-height:76px}
+.me{justify-self:start;display:grid;place-items:center;width:46px;height:46px;border-radius:14px;background:linear-gradient(135deg,#7c61c4,var(--hot));color:#17111f;font-size:18px;font-weight:750;letter-spacing:-.02em;text-decoration:none}
+.top nav{display:flex;gap:2px;padding:5px;border-radius:99px;background:var(--tint);border:1px solid var(--line)}
+.top nav a{flex:none;display:grid;place-items:center;min-height:40px;padding:0 18px;border-radius:99px;color:#cfc6dc;font-size:15.5px;font-weight:600;text-decoration:none;transition:background .2s,color .2s}
+.top nav a:hover{color:#fff;background:#2b2340}.top nav a[aria-current]{background:var(--hot);color:#17111f}
+.cv{justify-self:end;display:inline-flex;align-items:center;gap:8px;min-height:46px;padding:0 20px;border-radius:99px;border:1.5px solid #5b4f75;font-size:15.5px;font-weight:600;text-decoration:none;transition:border-color .2s,color .2s}.cv:hover{border-color:var(--hot);color:var(--hot)}.cv .ic{width:18px;height:18px}
+@media(max-width:760px){.top .in{display:block;padding:10px 0;min-height:0}.me,.cv{display:none}.top nav{justify-content:space-between;padding:4px;gap:0}.top nav a{padding:0 clamp(4px,1.65vw,16px);font-size:clamp(11px,3.42vw,16px)}}
 
 .hero{background:var(--grad,var(--main));color:var(--on);padding:clamp(12px,2vw,28px) max(5vw,16px) clamp(32px,5vw,64px)}
 .hero .in{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);align-items:center;gap:24px clamp(24px,4vw,64px)}
@@ -125,7 +125,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible{o
 .time li>div{background:var(--tint);border:1.5px solid var(--line);border-radius:20px;padding:20px 24px}.time b{display:block;color:var(--link);font-weight:600;margin:3px 0 6px}
 .how .tile{background:#5b3483;color:#ffb3d9}.how li{border:0;padding:24px;border-radius:22px;background:#532c78}.how ol{gap:14px}.how li h3{margin-top:18px}
 .pair li{display:flex;gap:18px}
-@media(max-width:760px){.nums dl div:last-child{grid-column:1/-1}#list summary::after{grid-row:1/3}.top nav{gap:0;width:100%;justify-content:space-between}.top nav a{font-size:clamp(13.5px,3.9vw,16px)}}
+@media(max-width:760px){.nums dl div:last-child{grid-column:1/-1}#list summary::after{grid-row:1/3}}
 @media(max-width:700px){.time li{grid-template-columns:minmax(0,1fr);padding-left:30px}.time li>span{padding-top:0}.time li::before{top:5px}.time li:not(:last-child)::after{top:22px;bottom:-19px}}
 @media(max-width:560px){.how li{display:grid;grid-template-columns:auto minmax(0,1fr);gap:0 16px;padding:18px}.how li .tile{grid-row:1/3}.how li h3{margin-top:0}}
 .years{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:repeat(5,auto);grid-auto-flow:column;gap:18px clamp(28px,5vw,72px);margin:28px 0 52px}
@@ -156,7 +156,9 @@ a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible{o
 </head>
 <body>
 <div class="top"><div class="in">
+<a class="me" href="#" aria-label="Saravanakumar Muthusamy, back to top">SM</a>
 <nav aria-label="Main"><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#experience">Experience</a><a href="#education">Education</a><a href="#contact">Contact</a></nav>
+<a class="cv" href="Saravanakumar_Resume.pdf" target="_blank" rel="noopener"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M10 9H8"/><path d="M16 13H8"/><path d="M16 17H8"/></svg>Resume</a>
 
 </div></div>
 
@@ -302,6 +304,9 @@ const layers=[
 ["Interface","React, Vue, Angular","interface",white,"#141414",z=>box(22,22,z,192,34,8,dark)+box(22,68,z,86,146,8,sky)+box(120,68,z,94,64,24,hot)+box(120,144,z,94,30,8,sky)+box(120,184,z,94,30,8,sky)]];
 $('stack').innerHTML=layers.map(([n,t,q,f,ink,top],i)=>{const z=i*112-80,h=36,[a,b]=c(0,W,z+11),[d,e]=c(W,W,z+11);return `<a href="#skills" data-q="${q}" aria-label="${n}: ${t}">${box(0,0,z,W,W,h,f)}${top(z+h)}<text fill="${ink}" transform="matrix(.866 .5 0 1 ${a} ${b})" x="16">${n}</text><text fill="${ink}" transform="matrix(.866 -.5 0 1 ${d} ${e})" x="14" style="font-size:16px">${t}</text></a>`}).join('');
 $('stack').querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{$('q').value=a.dataset.q;$('q').oninput()}));
+const links=[...document.querySelectorAll('.top nav a')],spots=links.map(a=>document.querySelector(a.hash));
+const spy=()=>{let n=-1;spots.forEach((s,i)=>{if(s.getBoundingClientRect().top<innerHeight*.35)n=i});if(innerHeight+scrollY>=document.documentElement.scrollHeight-4)n=links.length-1;links.forEach((a,i)=>i===n?a.setAttribute('aria-current','true'):a.removeAttribute('aria-current'))};
+addEventListener('scroll',spy,{passive:true});addEventListener('resize',spy);spy();
 }
 </script>
 </body>
